@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import matplotlib
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -77,3 +78,6 @@ plt.legend()
 # Save image
 plt.savefig("scatter_split_leaf_accuracy.png", dpi=300, bbox_inches="tight")
 plt.close()
+=======
+print("testing..")
+>>>>>>> 6c3582829e6fbf3b68cf84f7c43d210594497dc3
